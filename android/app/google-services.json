@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "888573180125",
+    "project_id": "hayah-5a54b",
+    "storage_bucket": "hayah-5a54b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:888573180125:android:a143c85c19a19f8f0d0334",
+        "android_client_info": {
+          "package_name": "com.example.hayah_project"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBgzEBVMg21HJqljx-JGmm7_BtiuGUET6I"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
