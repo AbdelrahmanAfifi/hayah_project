@@ -1,6 +1,6 @@
 import 'package:flutter_test/flutter_test.dart';
 
-import 'package:hayah_project/app.dart';
+import 'package:hayah_project/core/widgets/hayah_app.dart';
 
 void main() {
   testWidgets('shows the initial donor eligibility questionnaire', (tester) async {
