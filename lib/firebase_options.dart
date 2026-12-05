@@ -1,14 +1,12 @@
 import 'package:firebase_core/firebase_core.dart';
 import 'package:flutter/foundation.dart';
 
-/// Firebase project configuration for the registered HAYAH mobile apps.
+/// Firebase project configuration for the registered HAYAH apps.
 /// These identifiers are public client configuration values, not credentials.
 class DefaultFirebaseOptions {
   static FirebaseOptions get currentPlatform {
     if (kIsWeb) {
-      throw UnsupportedError(
-        'HAYAH Firebase is currently configured for mobile.',
-      );
+      return web;
     }
 
     switch (defaultTargetPlatform) {
@@ -22,6 +20,26 @@ class DefaultFirebaseOptions {
         );
     }
   }
+
+  /// Set these values from the Firebase Console web app configuration using
+  /// `--dart-define` when running or building for web.
+  static const FirebaseOptions web = FirebaseOptions(
+    apiKey: String.fromEnvironment('FIREBASE_API_KEY'),
+    appId: String.fromEnvironment('FIREBASE_APP_ID'),
+    messagingSenderId: String.fromEnvironment(
+      'FIREBASE_MESSAGING_SENDER_ID',
+      defaultValue: '888573180125',
+    ),
+    projectId: String.fromEnvironment(
+      'FIREBASE_PROJECT_ID',
+      defaultValue: 'hayah-5a54b',
+    ),
+    authDomain: String.fromEnvironment('FIREBASE_AUTH_DOMAIN'),
+    storageBucket: String.fromEnvironment(
+      'FIREBASE_STORAGE_BUCKET',
+      defaultValue: 'hayah-5a54b.firebasestorage.app',
+    ),
+  );
 
   static const FirebaseOptions android = FirebaseOptions(
     apiKey: 'AIzaSyBgzEBVMg21HJqljx-JGmm7_BtiuGUET6I',
