@@ -13,16 +13,11 @@ Firebase startup is configured for Android and iOS. The app initializes Firebase
 
 ### Run on Chrome
 
-The Flutter web platform files are in `web/`. Register a Web app under Firebase project `hayah-5a54b`, then pass its web configuration when running the app:
+The Flutter web platform files are in `web/`. The HAYAH Web app is registered in Firebase project `hayah-5a54b`, and its options are included in `lib/firebase_options.dart`. Run the app with:
 
 ```sh
-flutter run -d chrome \
-  --dart-define=FIREBASE_API_KEY=<web-api-key> \
-  --dart-define=FIREBASE_APP_ID=<web-app-id> \
-  --dart-define=FIREBASE_AUTH_DOMAIN=<web-auth-domain>
+flutter run -d chrome
 ```
-
-The sender ID, project ID, and storage bucket default to the existing HAYAH project values. Override them with `FIREBASE_MESSAGING_SENDER_ID`, `FIREBASE_PROJECT_ID`, and `FIREBASE_STORAGE_BUCKET` if the Web app configuration shows different values. Firebase web configuration can be found in Firebase Console > Project settings > General > Your apps > Web app.
 
 ## Firebase project
 

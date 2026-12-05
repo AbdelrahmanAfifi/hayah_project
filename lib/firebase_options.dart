@@ -21,24 +21,14 @@ class DefaultFirebaseOptions {
     }
   }
 
-  /// Set these values from the Firebase Console web app configuration using
-  /// `--dart-define` when running or building for web.
+  /// Firebase options for the HAYAH Web app registered in Firebase Console.
   static const FirebaseOptions web = FirebaseOptions(
-    apiKey: String.fromEnvironment('FIREBASE_API_KEY'),
-    appId: String.fromEnvironment('FIREBASE_APP_ID'),
-    messagingSenderId: String.fromEnvironment(
-      'FIREBASE_MESSAGING_SENDER_ID',
-      defaultValue: '888573180125',
-    ),
-    projectId: String.fromEnvironment(
-      'FIREBASE_PROJECT_ID',
-      defaultValue: 'hayah-5a54b',
-    ),
-    authDomain: String.fromEnvironment('FIREBASE_AUTH_DOMAIN'),
-    storageBucket: String.fromEnvironment(
-      'FIREBASE_STORAGE_BUCKET',
-      defaultValue: 'hayah-5a54b.firebasestorage.app',
-    ),
+    apiKey: 'AIzaSyAdWKJu0tqqEDia7w8MnE8_MG9OYIsuKfE',
+    appId: '1:888573180125:web:0c273ad6418ea1c20d0334',
+    messagingSenderId: '888573180125',
+    projectId: 'hayah-5a54b',
+    authDomain: 'hayah-5a54b.firebaseapp.com',
+    storageBucket: 'hayah-5a54b.firebasestorage.app',
   );
 
   static const FirebaseOptions android = FirebaseOptions(
